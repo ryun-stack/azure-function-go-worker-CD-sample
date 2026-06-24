@@ -1,32 +1,52 @@
-# If you prefer the allow list template instead of the deny list, see community template:
-# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
-#
-# Binaries for programs and plugins
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
+bin/
+**/bin/
+!Modules/**
+obj
+csx
+.vs
+edge
+Publish
 
-# Test binary, built with `go test -c`
-*.test
+*.user
+*.suo
+*.cscfg
+*.Cache
+project.lock.json
 
-# Code coverage profiles and other test artifacts
-*.out
-coverage.*
-*.coverprofile
-profile.cov
+/packages
+/TestResults
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
+/tools/NuGet.exe
+/App_Data
+/secrets
+/data
+.secrets
+appsettings.json
+local.settings.json
 
-# Go workspace file
-go.work
-go.work.sum
+node_modules
+dist
 
-# env file
+# Local python packages
+.python_packages/
+
+# Python Environments
 .env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
 
-# Editor/IDE
-# .idea/
-# .vscode/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Azurite artifacts
+__blobstorage__
+__queuestorage__
+__tablestorage__/
+__azurite_db*__.json
+AzuriteConfig
